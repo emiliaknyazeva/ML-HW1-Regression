@@ -1,8 +1,8 @@
+streamlit==1.68.0
 scikit-learn==1.8.0
-numpy<2.4
-pandas>=2.2,<3
-matplotlib
-seaborn>=0.13.2
-streamlit
-ydata-profiling
-jupyter
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.10.0 ; python_version < "3.14"
+matplotlib==3.10.8 ; python_version >= "3.14"
+seaborn==0.13.2
